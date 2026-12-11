@@ -1,3 +1,4 @@
+-- Hiba Djellab
 CREATE TABLE attendance (
   session_id INT NOT NULL,
   student_id INT NOT NULL,
