@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Session page</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/autosave.js"></script>
+</head>
+<body>
+
+<h2>Attendance - Session 42</h2>
+
+<table id="attendance-table" border="1" cellpadding="6" data-session-id="42">
+<thead>
+<tr>
+<th>Last name</th>
+<th>First name</th>
+<th>Present</th>
+<th>Participated</th>
+</tr>
+</thead>
+<tbody>
+<tr data-student-id="1">
+<td>Benali</td>
+<td>Sara</td>
+<td><input type="checkbox" class="chk-present"></td>
+<td><input type="checkbox" class="chk-participated"></td>
+</tr>
+<tr data-student-id="2">
+<td>Haddad</td>
+<td>Yacine</td>
+<td><input type="checkbox" class="chk-present"></td>
+<td><input type="checkbox" class="chk-participated"></td>
+</tr>
+<tr data-student-id="3">
+<td>Merabet</td>
+<td>Lina</td>
+<td><input type="checkbox" class="chk-present"></td>
+<td><input type="checkbox" class="chk-participated"></td>
+</tr>
+</tbody>
+</table>
+
+<div id="save-status"></div>
+
+</body>
+</html>
