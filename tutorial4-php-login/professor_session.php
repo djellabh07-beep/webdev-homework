@@ -7,6 +7,7 @@ if (!isset($_SESSION["user_id"]) || !isset($_SESSION["role"])) {
     exit;
 }
 
+// Saidani Cerine
 if ($_SESSION["role"] != "prof") {
     if ($_SESSION["role"] == "student") {
         header("Location: student.php");
