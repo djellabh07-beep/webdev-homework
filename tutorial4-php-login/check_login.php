@@ -1,5 +1,5 @@
 <?php
-// Saidani Cerine
+// saidani cerine
 if (!isset($_POST["username"]) || !isset($_POST["password"]) || $_POST["username"] == "" || $_POST["password"] == "") {
     echo "<p>Please fill in the username and the password.</p>";
     echo "<p><a href='login.php'>Back to the login page</a></p>";
